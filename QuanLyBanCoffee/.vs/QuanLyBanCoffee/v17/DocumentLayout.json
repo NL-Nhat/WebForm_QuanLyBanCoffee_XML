@@ -1,0 +1,559 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|c:\\download\\quanlybancoffee\\quanlybancoffee\\quanlybancoffee\\gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\frmban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\frmban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\uc_ban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\uc_ban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\uc_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\uc_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\uc_doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\uc_doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\uc_dsdh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\uc_dsdh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\productcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\admin\\uc_douong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\admin\\uc_douong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\admin\\uc_baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\admin\\uc_baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\admin\\frmmainadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\admin\\frmmainadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\frmorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\frmorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\bin\\Debug\\HinhAnh\\ame.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QuanLyBanCoffee\\bin\\Debug\\HinhAnh\\ame.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\frmorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\frmorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\class\\baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\class\\baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\class\\baocaodoanhthungay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\class\\baocaodoanhthungay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\class\\ban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\class\\ban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\hoadontinhtien.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\hoadontinhtien.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\admin\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\admin\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\uc_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\uc_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\class\\thongkedanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\class\\thongkedanhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\class\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\class\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\uc_ban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\uc_ban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\class\\filexml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\class\\filexml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\frmban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\frmban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\admin\\frmmainadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\admin\\frmmainadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\class\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\class\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\class\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\class\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\admin\\uc_douong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\admin\\uc_douong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\gui\\admin\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\gui\\admin\\uc_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\quanlybancoffee\\class\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78DF25F-7DE0-42FE-A1E0-92E1F9A0BCEA}|QuanLyBanCoffee\\QuanLyBanCoffee.csproj|solutionrelative:quanlybancoffee\\class\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 39,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UC_BaoCao.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\UC_BaoCao.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\Admin\\UC_BaoCao.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\UC_BaoCao.cs [Design]",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\Admin\\UC_BaoCao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T03:19:14.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ame.jpg - Bitmap [234x148, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\bin\\Debug\\HinhAnh\\ame.jpg",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\bin\\Debug\\HinhAnh\\ame.jpg",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\bin\\Debug\\HinhAnh\\ame.jpg - Bitmap [234x148, 24 bit, JPG]",
+              "RelativeToolTip": "QuanLyBanCoffee\\bin\\Debug\\HinhAnh\\ame.jpg - Bitmap [234x148, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-16T03:07:37.045Z",
+              "EditorCaption": " - Bitmap [234x148, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UC_DoiMatKhau.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_DoiMatKhau.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\UC_DoiMatKhau.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_DoiMatKhau.cs [Design]*",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\UC_DoiMatKhau.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T02:57:31.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmOrder.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmOrder.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\frmOrder.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmOrder.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\frmOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T14:55:59.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaoCao.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\BaoCao.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\Class\\BaoCao.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\BaoCao.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\Class\\BaoCao.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T09:16:03.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Ban.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\Ban.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\Class\\Ban.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\Ban.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\Class\\Ban.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T12:07:11.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HoaDonTinhTien.xslt",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\HoaDonTinhTien.xslt",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\HoaDonTinhTien.xslt",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\HoaDonTinhTien.xslt",
+              "RelativeToolTip": "QuanLyBanCoffee\\HoaDonTinhTien.xslt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-12-14T12:07:03.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\App.config",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\App.config",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\App.config",
+              "RelativeToolTip": "QuanLyBanCoffee\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-14T12:06:57.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UC_NhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\UC_NhanVien.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\Admin\\UC_NhanVien.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\UC_NhanVien.cs [Design]",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\Admin\\UC_NhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:02:50.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\NhanVien.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\Class\\NhanVien.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\NhanVien.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\Class\\NhanVien.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAkwBYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:37:41.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TaiKhoan.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\TaiKhoan.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\Class\\TaiKhoan.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\TaiKhoan.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\Class\\TaiKhoan.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAuwJEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:39:29.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UC_NhanVien.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\UC_NhanVien.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\Admin\\UC_NhanVien.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\UC_NhanVien.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\Admin\\UC_NhanVien.cs",
+              "ViewState": "AgIAAGgBAAAAAAAAAAAiwDwBAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:33:04.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UC_DoUong.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\UC_DoUong.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\Admin\\UC_DoUong.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\UC_DoUong.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\Admin\\UC_DoUong.cs",
+              "ViewState": "AgIAAG0BAAAAAAAAAAASwH8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:37:00.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UC_Ban.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_Ban.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\UC_Ban.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_Ban.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\UC_Ban.cs",
+              "ViewState": "AgIAAL0BAAAAAAAAAAAuwMwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:06:56.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UC_DoUong.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\UC_DoUong.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\Admin\\UC_DoUong.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\UC_DoUong.cs [Design]",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\Admin\\UC_DoUong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:04:06.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frmMainAdmin.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\frmMainAdmin.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\Admin\\frmMainAdmin.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\frmMainAdmin.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\Admin\\frmMainAdmin.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAwwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:01:11.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmMainAdmin.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\frmMainAdmin.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\Admin\\frmMainAdmin.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\Admin\\frmMainAdmin.cs [Design]",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\Admin\\frmMainAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:54:12.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DangNhap.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\DangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\Class\\DangNhap.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\DangNhap.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\Class\\DangNhap.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:39:26.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FileXML.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\FileXML.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\Class\\FileXML.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\FileXML.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\Class\\FileXML.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:59:06.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmMain.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\frmMain.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmMain.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\frmMain.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAawG4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:58:17.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmBan.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmBan.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\frmBan.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmBan.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\frmBan.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAwwGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:45:48.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaoCaoDoanhThuNgay.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\BaoCaoDoanhThuNgay.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\Class\\BaoCaoDoanhThuNgay.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\BaoCaoDoanhThuNgay.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\Class\\BaoCaoDoanhThuNgay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:27:50.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ThongKeDanhMuc.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\ThongKeDanhMuc.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\Class\\ThongKeDanhMuc.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\ThongKeDanhMuc.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\Class\\ThongKeDanhMuc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:27:29.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UC_DoanhThu.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_DoanhThu.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\UC_DoanhThu.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_DoanhThu.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\UC_DoanhThu.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwDMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:27:05.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UC_DoanhThu.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_DoanhThu.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\UC_DoanhThu.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_DoanhThu.cs [Design]",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\UC_DoanhThu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:26:39.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\Order.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\Class\\Order.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\Class\\Order.cs",
+              "RelativeToolTip": "QuanLyBanCoffee\\Class\\Order.cs",
+              "ViewState": "AgIAAF4BAAAAAAAAAAAAwG4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:12:15.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UC_DSDH.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_DSDH.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\UC_DSDH.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_DSDH.cs [Design]",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\UC_DSDH.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:12:05.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductCard.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\ProductCard.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\ProductCard.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\ProductCard.cs [Design]",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\ProductCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:12:03.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UC_Ban.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_Ban.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\UC_Ban.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\UC_Ban.cs [Design]",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\UC_Ban.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:12:02.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmOrder.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmOrder.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\frmOrder.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmOrder.cs [Design]",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\frmOrder.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:12:01.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmMain.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\frmMain.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmMain.cs [Design]",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:12:00.218Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmBan.cs [Design]",
+              "DocumentMoniker": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmBan.cs",
+              "RelativeDocumentMoniker": "QuanLyBanCoffee\\GUI\\frmBan.cs",
+              "ToolTip": "C:\\Download\\QuanLyBanCoffee\\QuanLyBanCoffee\\QuanLyBanCoffee\\GUI\\frmBan.cs [Design]",
+              "RelativeToolTip": "QuanLyBanCoffee\\GUI\\frmBan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:10:38.265Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

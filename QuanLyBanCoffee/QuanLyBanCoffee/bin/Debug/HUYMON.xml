@@ -1,0 +1,71 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="_x0027_HUYMON_x0027_" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="_x0027_HUYMON_x0027_">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaHuy" type="xs:int" minOccurs="0" />
+                <xs:element name="MaOder" type="xs:int" minOccurs="0" />
+                <xs:element name="MaSanPham" type="xs:int" minOccurs="0" />
+                <xs:element name="SoLuong" type="xs:int" minOccurs="0" />
+                <xs:element name="LyDo" type="xs:string" minOccurs="0" />
+                <xs:element name="ThoiGianHuy" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <_x0027_HUYMON_x0027_>
+    <MaHuy>1</MaHuy>
+    <MaOder>7</MaOder>
+    <MaSanPham>5</MaSanPham>
+    <SoLuong>1</SoLuong>
+    <LyDo>Khách đổi món</LyDo>
+    <ThoiGianHuy>2025-12-14T19:03:31.593+07:00</ThoiGianHuy>
+  </_x0027_HUYMON_x0027_>
+  <_x0027_HUYMON_x0027_>
+    <MaHuy>2</MaHuy>
+    <MaOder>8</MaOder>
+    <MaSanPham>9</MaSanPham>
+    <SoLuong>1</SoLuong>
+    <LyDo>Món pha nhầm</LyDo>
+    <ThoiGianHuy>2025-12-14T19:03:31.593+07:00</ThoiGianHuy>
+  </_x0027_HUYMON_x0027_>
+  <_x0027_HUYMON_x0027_>
+    <MaHuy>3</MaHuy>
+    <MaOder>28</MaOder>
+    <MaSanPham>11</MaSanPham>
+    <SoLuong>1</SoLuong>
+    <LyDo>Khách đổi món</LyDo>
+    <ThoiGianHuy>2025-03-13T13:00:00+07:00</ThoiGianHuy>
+  </_x0027_HUYMON_x0027_>
+  <_x0027_HUYMON_x0027_>
+    <MaHuy>4</MaHuy>
+    <MaOder>29</MaOder>
+    <MaSanPham>1</MaSanPham>
+    <SoLuong>1</SoLuong>
+    <LyDo>Khách đổi món</LyDo>
+    <ThoiGianHuy>2025-03-13T13:00:00+07:00</ThoiGianHuy>
+  </_x0027_HUYMON_x0027_>
+  <_x0027_HUYMON_x0027_>
+    <MaHuy>5</MaHuy>
+    <MaOder>30</MaOder>
+    <MaSanPham>2</MaSanPham>
+    <SoLuong>1</SoLuong>
+    <LyDo>Khách đổi món</LyDo>
+    <ThoiGianHuy>2025-06-13T13:00:00+07:00</ThoiGianHuy>
+  </_x0027_HUYMON_x0027_>
+  <_x0027_HUYMON_x0027_>
+    <MaHuy>6</MaHuy>
+    <MaOder>3</MaOder>
+    <MaSanPham>10</MaSanPham>
+    <SoLuong>1</SoLuong>
+    <LyDo>Không thích</LyDo>
+    <ThoiGianHuy>2025-12-16T09:50:32.563+07:00</ThoiGianHuy>
+  </_x0027_HUYMON_x0027_>
+</NewDataSet>
