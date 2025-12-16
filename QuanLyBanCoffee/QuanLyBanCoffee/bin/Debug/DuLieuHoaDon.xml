@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HoaDonTinhTien>
+  <SoBan>Bàn 1</SoBan>
+  <Ngay>16/12/2025</Ngay>
+  <ThuNgan>Lê Văn A</ThuNgan>
+  <ThoiGianIn>09:49</ThoiGianIn>
+  <TongTien>124200.000</TongTien>
+  <ChiTiet>
+    <MatHang>
+      <Ten>Sinh tố chuối yến mạch</Ten>
+      <SoLuong>2</SoLuong>
+      <Gia>55000.00</Gia>
+      <ThanhTien>110000.00</ThanhTien>
+    </MatHang>
+    <MatHang>
+      <Ten>Cà phê sữa đá</Ten>
+      <SoLuong>1</SoLuong>
+      <Gia>28000.00</Gia>
+      <ThanhTien>28000.00</ThanhTien>
+    </MatHang>
+  </ChiTiet>
+</HoaDonTinhTien>
