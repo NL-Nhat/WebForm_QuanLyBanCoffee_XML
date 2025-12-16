@@ -75,7 +75,7 @@
 				<div class="header">
 					<h1>HÓA ĐƠN BÁN HÀNG</h1>
 					<h2>
-						Bàn <xsl:value-of select="SoBan"/>
+						<xsl:value-of select="SoBan"/>
 					</h2>
 				</div>
 

@@ -12,7 +12,7 @@ namespace QuanLyBanCoffee.Class
 {
     class FileXml
     {
-        private string Conn = @"Data Source=.;Initial Catalog=QuanLyBanCaPhe;Integrated Security=True;";
+        private string Conn = @"Data Source=LAPTOP-EV0CEDV3;Initial Catalog=QuanLyBanCaPhe;Integrated Security=True;";
 
 
         // Hiển thị dữ liệu từ file XML
@@ -49,7 +49,7 @@ namespace QuanLyBanCoffee.Class
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Lỗi khi tạo file XML cho bảng {bang}: {ex.Message}", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+               // MessageBox.Show($"Lỗi khi tạo file XML cho bảng {bang}: {ex.Message}", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 

@@ -104,5 +104,10 @@ namespace QuanLyBanCoffee
                                 MessageBoxIcon.Error);
             }
         }
+
+        private void frmMain_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

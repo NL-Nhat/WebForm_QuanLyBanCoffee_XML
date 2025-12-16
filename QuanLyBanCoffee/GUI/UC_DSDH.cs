@@ -29,7 +29,7 @@ namespace QuanLyBanCoffee.GUI
             SetupDisplayDataGridView();
             dgvDSDH.DataSource = dtDSDH;
 
-            dgvDSDH.CellClick += dgvDSDH_CellClick;
+            //dgvDSDH.CellClick += dgvDSDH_CellClick;
         }
 
         private void SetupDisplayDataGridView()
@@ -44,21 +44,21 @@ namespace QuanLyBanCoffee.GUI
                     Name = "MaOrder",
                     HeaderText = "Mã Order",
                     DataPropertyName = "MaOrder",
-                    Visible = true
+                    Visible = false
                 };
                 dgvDSDH.Columns.Add(colMaOrder);
 
                 dgvDSDH.Columns.Add(new DataGridViewTextBoxColumn()
                 {
                     Name = "TenBan",
-                    HeaderText = "Tên Bàn",
+                    HeaderText = "Bàn",
                     DataPropertyName = "TenBan",
                 });
 
                 dgvDSDH.Columns.Add(new DataGridViewTextBoxColumn()
                 {
                     Name = "TenTang",
-                    HeaderText = "Tên Tầng",
+                    HeaderText = "Tầng",
                     DataPropertyName = "TenTang",
                 });
 
@@ -123,31 +123,31 @@ namespace QuanLyBanCoffee.GUI
             }
         }
 
-        private void dgvDSDH_CellClick(object sender, DataGridViewCellEventArgs e)
-        {
-            if (e.RowIndex < 0) return; // bỏ qua header
+        //private void dgvDSDH_CellClick(object sender, DataGridViewCellEventArgs e)
+        //{
+        //    if (e.RowIndex < 0) return; // bỏ qua header
 
-            var row = dgvDSDH.Rows[e.RowIndex];
+        //    var row = dgvDSDH.Rows[e.RowIndex];
 
-            var cellValue = row.Cells["MaOrder"].Value;
+        //    var cellValue = row.Cells["MaOrder"].Value;
 
-            // Nếu null hoặc rỗng thì không làm gì
-            if (cellValue == null || string.IsNullOrWhiteSpace(cellValue.ToString()))
-            {
-                return;
-            }
+        //    // Nếu null hoặc rỗng thì không làm gì
+        //    if (cellValue == null || string.IsNullOrWhiteSpace(cellValue.ToString()))
+        //    {
+        //        return;
+        //    }
 
-            // Chuyển sang int an toàn
-            if (int.TryParse(cellValue.ToString(), out int maOrder))
-            {
-                selectedMaOrder = maOrder;
-                MessageBox.Show($"Đã chọn Mã Order: {selectedMaOrder}", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
-            }
-            else
-            {
-                MessageBox.Show("Giá trị Mã Order không hợp lệ!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
-        }
+        //    // Chuyển sang int an toàn
+        //    if (int.TryParse(cellValue.ToString(), out int maOrder))
+        //    {
+        //        selectedMaOrder = maOrder;
+        //        //MessageBox.Show($"Đã chọn Mã Order: {selectedMaOrder}", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        //    }
+        //    else
+        //    {
+        //        MessageBox.Show("Giá trị Mã Order không hợp lệ!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        //    }
+        //}
 
 
     }

@@ -142,7 +142,7 @@ namespace QuanLyBanCoffee.Class
 
                 // Lọc ChiTietOder dựa trên các MaOder đã thanh toán
                 var queryChiTiet = tbChiTiet.AsEnumerable()
-                    .Where(ct => dsMaOrderThanhToan.Contains(ct["MaOder"].ToString()));
+                    .Where(ct => dsMaOrderThanhToan.Contains(ct["MaOder"].ToString()) && ct["TrangThai"].ToString() == "Đã thanh toán");
 
                 var querySanPham = tbSanPham.AsEnumerable();
                 var queryDanhMuc = tbDanhMuc.AsEnumerable();

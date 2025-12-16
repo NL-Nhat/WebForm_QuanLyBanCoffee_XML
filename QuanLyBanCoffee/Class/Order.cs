@@ -372,7 +372,7 @@ namespace QuanLyBanCoffee.Class
 
                     // Lấy tổng số lượng món từ CHITIETODER
                     int soLuongMon = tbCT.AsEnumerable()
-                                         .Where(ct => Convert.ToInt32(ct["MaOder"]) == maOrder)
+                                         .Where(ct => Convert.ToInt32(ct["MaOder"]) == maOrder && ct["TrangThai"].ToString() == "Đã thanh toán")
                                          .Sum(ct => Convert.ToInt32(ct["SoLuong"]));
 
                     result.Rows.Add(
