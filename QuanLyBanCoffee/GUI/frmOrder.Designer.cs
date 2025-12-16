@@ -232,7 +232,7 @@ namespace QuanLyBanCoffee.GUI
             this.Controls.Add(this.tableLayoutPanel1);
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "frmOrder";
-            this.Text = "frmOrder";
+            this.Text = "Order";
             this.Load += new System.EventHandler(this.frmOrder_Load);
             this.tableLayoutPanel1.ResumeLayout(false);
             this.panel1.ResumeLayout(false);

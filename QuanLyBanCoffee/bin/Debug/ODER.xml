@@ -26,8 +26,8 @@
     <MaOder>1</MaOder>
     <MaBan>1</MaBan>
     <MaNhanVien>2</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:21:49.127+07:00</ThoiGianBatDau>
-    <ThoiGianThanhToan>2025-11-23T20:51:49.127+07:00</ThoiGianThanhToan>
+    <ThoiGianBatDau>2025-12-13T22:58:54.597+07:00</ThoiGianBatDau>
+    <ThoiGianThanhToan>2025-12-13T23:28:54.597+07:00</ThoiGianThanhToan>
     <ChietKhau>0</ChietKhau>
     <TongTien>120000.00</TongTien>
     <TrangThai>Đã thanh toán</TrangThai>
@@ -36,8 +36,8 @@
     <MaOder>2</MaOder>
     <MaBan>2</MaBan>
     <MaNhanVien>3</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:21:49.127+07:00</ThoiGianBatDau>
-    <ThoiGianThanhToan>2025-11-23T20:46:49.127+07:00</ThoiGianThanhToan>
+    <ThoiGianBatDau>2025-12-13T22:58:54.597+07:00</ThoiGianBatDau>
+    <ThoiGianThanhToan>2025-12-13T23:23:54.597+07:00</ThoiGianThanhToan>
     <ChietKhau>0</ChietKhau>
     <TongTien>95000.00</TongTien>
     <TrangThai>Đã thanh toán</TrangThai>
@@ -46,18 +46,17 @@
     <MaOder>3</MaOder>
     <MaBan>3</MaBan>
     <MaNhanVien>4</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:21:49.127+07:00</ThoiGianBatDau>
-    <ThoiGianThanhToan>2025-11-23T20:32:59.583+07:00</ThoiGianThanhToan>
+    <ThoiGianBatDau>2025-12-13T22:58:54.597+07:00</ThoiGianBatDau>
     <ChietKhau>0</ChietKhau>
-    <TongTien>30000.00</TongTien>
-    <TrangThai>Đã thanh toán</TrangThai>
+    <TongTien>0.00</TongTien>
+    <TrangThai>Chưa thanh toán</TrangThai>
   </_x0027_ODER_x0027_>
   <_x0027_ODER_x0027_>
     <MaOder>4</MaOder>
     <MaBan>4</MaBan>
     <MaNhanVien>5</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:21:49.127+07:00</ThoiGianBatDau>
-    <ThoiGianThanhToan>2025-11-23T20:36:49.127+07:00</ThoiGianThanhToan>
+    <ThoiGianBatDau>2025-12-13T22:58:54.597+07:00</ThoiGianBatDau>
+    <ThoiGianThanhToan>2025-12-13T23:13:54.597+07:00</ThoiGianThanhToan>
     <ChietKhau>0</ChietKhau>
     <TongTien>80000.00</TongTien>
     <TrangThai>Đã thanh toán</TrangThai>
@@ -66,18 +65,17 @@
     <MaOder>5</MaOder>
     <MaBan>5</MaBan>
     <MaNhanVien>1</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:21:49.127+07:00</ThoiGianBatDau>
-    <ThoiGianThanhToan>2025-11-23T20:40:33.9074721+07:00</ThoiGianThanhToan>
+    <ThoiGianBatDau>2025-12-13T22:58:54.597+07:00</ThoiGianBatDau>
     <ChietKhau>0</ChietKhau>
-    <TongTien>80000.00</TongTien>
-    <TrangThai>Đã thanh toán</TrangThai>
+    <TongTien>0.00</TongTien>
+    <TrangThai>Chưa thanh toán</TrangThai>
   </_x0027_ODER_x0027_>
   <_x0027_ODER_x0027_>
     <MaOder>6</MaOder>
     <MaBan>6</MaBan>
     <MaNhanVien>2</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:21:49.127+07:00</ThoiGianBatDau>
-    <ThoiGianThanhToan>2025-11-23T20:41:49.127+07:00</ThoiGianThanhToan>
+    <ThoiGianBatDau>2025-12-13T22:58:54.597+07:00</ThoiGianBatDau>
+    <ThoiGianThanhToan>2025-12-13T23:18:54.597+07:00</ThoiGianThanhToan>
     <ChietKhau>0</ChietKhau>
     <TongTien>65000.00</TongTien>
     <TrangThai>Đã thanh toán</TrangThai>
@@ -86,7 +84,7 @@
     <MaOder>7</MaOder>
     <MaBan>7</MaBan>
     <MaNhanVien>3</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:21:49.127+07:00</ThoiGianBatDau>
+    <ThoiGianBatDau>2025-12-13T22:58:54.597+07:00</ThoiGianBatDau>
     <ChietKhau>0</ChietKhau>
     <TongTien>0.00</TongTien>
     <TrangThai>Đã huỷ</TrangThai>
@@ -95,7 +93,7 @@
     <MaOder>8</MaOder>
     <MaBan>8</MaBan>
     <MaNhanVien>4</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:21:49.127+07:00</ThoiGianBatDau>
+    <ThoiGianBatDau>2025-12-13T22:58:54.597+07:00</ThoiGianBatDau>
     <ChietKhau>0</ChietKhau>
     <TongTien>0.00</TongTien>
     <TrangThai>Đã huỷ</TrangThai>
@@ -104,8 +102,8 @@
     <MaOder>9</MaOder>
     <MaBan>9</MaBan>
     <MaNhanVien>5</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:21:49.127+07:00</ThoiGianBatDau>
-    <ThoiGianThanhToan>2025-11-23T21:01:49.127+07:00</ThoiGianThanhToan>
+    <ThoiGianBatDau>2025-12-13T22:58:54.597+07:00</ThoiGianBatDau>
+    <ThoiGianThanhToan>2025-12-13T23:38:54.597+07:00</ThoiGianThanhToan>
     <ChietKhau>0</ChietKhau>
     <TongTien>105000.00</TongTien>
     <TrangThai>Đã thanh toán</TrangThai>
@@ -114,7 +112,7 @@
     <MaOder>10</MaOder>
     <MaBan>10</MaBan>
     <MaNhanVien>1</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:21:49.127+07:00</ThoiGianBatDau>
+    <ThoiGianBatDau>2025-12-13T22:58:54.597+07:00</ThoiGianBatDau>
     <ChietKhau>0</ChietKhau>
     <TongTien>0.00</TongTien>
     <TrangThai>Chưa thanh toán</TrangThai>
@@ -123,7 +121,7 @@
     <MaOder>11</MaOder>
     <MaBan>1</MaBan>
     <MaNhanVien>2</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:21:49.127+07:00</ThoiGianBatDau>
+    <ThoiGianBatDau>2025-12-13T22:58:54.597+07:00</ThoiGianBatDau>
     <ChietKhau>0</ChietKhau>
     <TongTien>110000.00</TongTien>
     <TrangThai>Chưa thanh toán</TrangThai>
@@ -327,12 +325,22 @@
   </_x0027_ODER_x0027_>
   <_x0027_ODER_x0027_>
     <MaOder>32</MaOder>
-    <MaBan>2</MaBan>
+    <MaBan>7</MaBan>
     <MaNhanVien>2</MaNhanVien>
-    <ThoiGianBatDau>2025-11-23T20:41:30.9472943+07:00</ThoiGianBatDau>
-    <ThoiGianThanhToan>2025-11-23T20:41:48.1394043+07:00</ThoiGianThanhToan>
-    <ChietKhau>0.1</ChietKhau>
-    <TongTien>625500.000</TongTien>
+    <ThoiGianBatDau>2025-12-13T23:03:15.847+07:00</ThoiGianBatDau>
+    <ThoiGianThanhToan>2025-12-13T23:03:26.84+07:00</ThoiGianThanhToan>
+    <ChietKhau>0.2</ChietKhau>
+    <TongTien>190400.00</TongTien>
+    <TrangThai>Đã thanh toán</TrangThai>
+  </_x0027_ODER_x0027_>
+  <_x0027_ODER_x0027_>
+    <MaOder>33</MaOder>
+    <MaBan>7</MaBan>
+    <MaNhanVien>2</MaNhanVien>
+    <ThoiGianBatDau>2025-12-14T22:26:19.1080772+07:00</ThoiGianBatDau>
+    <ThoiGianThanhToan>2025-12-14T22:26:35.8875689+07:00</ThoiGianThanhToan>
+    <ChietKhau>0</ChietKhau>
+    <TongTien>184000.00</TongTien>
     <TrangThai>Đã thanh toán</TrangThai>
   </_x0027_ODER_x0027_>
 </NewDataSet>

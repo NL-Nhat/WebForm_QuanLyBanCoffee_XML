@@ -75,6 +75,10 @@ namespace QuanLyBanCoffee.GUI
         public frmOrder()
         {
             InitializeComponent();
+
+            // Wire-up sự kiện cho nút Tìm kiếm và cho Enter trong textbox
+            this.btnTimKiem.Click += BtnTimKiem_Click;
+            this.txtTimKiem.KeyDown += TxtTimKiem_KeyDown;
         }
 
         private void frmOrder_Load(object sender, EventArgs e)
@@ -200,8 +204,99 @@ namespace QuanLyBanCoffee.GUI
                 }
             }
             catch (Exception ex)
-            {
+            {   
                 MessageBox.Show($"Lỗi khi đọc dữ liệu sản phẩm: {ex.Message}", "Lỗi Dữ Liệu", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        // MỚI: Tải sản phẩm theo từ khóa tìm kiếm
+        private void LoadSanPhamTheoTuKhoa(string tuKhoa)
+        {
+            flpDSMon.Controls.Clear();
+
+            try
+            {
+                DataTable dtSanPham = fileXml.HienThi("SANPHAM.xml");
+                if (dtSanPham == null || dtSanPham.Rows.Count == 0) return;
+
+                var filtered = dtSanPham.AsEnumerable()
+                    .Where(r => r["TenSanPham"] != DBNull.Value &&
+                                r["TenSanPham"].ToString().IndexOf(tuKhoa, StringComparison.OrdinalIgnoreCase) >= 0)
+                    .ToList();
+
+                string appDirectory = Application.StartupPath;
+                string imageBaseDir = Path.Combine(appDirectory, "HinhAnh");
+
+                foreach (var row in filtered)
+                {
+                    int maSanPham = 0;
+                    decimal donGia = 0;
+
+                    if (!int.TryParse(row["MaSanPham"]?.ToString(), out maSanPham)) continue;
+                    if (!decimal.TryParse(row["DonGia"]?.ToString(), out donGia)) continue;
+
+                    string tenSanPham = row["TenSanPham"].ToString();
+                    string tenFileAnh = row["HinhAnhURL"]?.ToString() ?? "";
+                    string imagePath = Path.Combine(imageBaseDir, tenFileAnh);
+
+                    pcMon productCard = new pcMon();
+
+                    productCard.MaSanPham = maSanPham;
+                    productCard.DonGia = donGia;
+                    productCard.TenMonAn = tenSanPham;
+
+                    if (!string.IsNullOrEmpty(tenFileAnh) && File.Exists(imagePath))
+                    {
+                        try
+                        {
+                            using (FileStream fs = new FileStream(imagePath, FileMode.Open, FileAccess.Read))
+                            {
+                                productCard.AnhMonAn.Image = Image.FromStream(fs);
+                            }
+                        }
+                        catch { /* ignore image load errors */ }
+                    }
+
+                    productCard.tenMon.Text = tenSanPham;
+                    productCard.giaMon.Text = $"Giá: {donGia.ToString("N0")} VND";
+                    productCard.MonAn_Click += ProductCard_MonAnClick;
+
+                    flpDSMon.Controls.Add(productCard);
+                }
+
+                // Nếu không tìm thấy kết quả, có thể để trống hoặc thông báo
+                if (filtered.Count == 0)
+                {
+                    // Tùy chọn: hiển thị label tạm, hoặc MessageBox. Ở đây giữ im lặng để UX giống hiện tại.
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Lỗi khi tìm kiếm sản phẩm: {ex.Message}", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        // MỚI: event handler cho nút Tìm kiếm
+        private void BtnTimKiem_Click(object sender, EventArgs e)
+        {
+            string tuKhoa = txtTimKiem.Text.Trim();
+            if (string.IsNullOrEmpty(tuKhoa))
+            {
+                // nếu rỗng trả về danh sách mặc định (ví dụ danh mục Cà phê)
+                LoadSanPhamVaoPanel(1);
+                return;
+            }
+            LoadSanPhamTheoTuKhoa(tuKhoa);
+        }
+
+        // MỚI: xử lý nhấn Enter trong textbox
+        private void TxtTimKiem_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                BtnTimKiem_Click(sender, EventArgs.Empty);
+                e.Handled = true;
+                e.SuppressKeyPress = true;
             }
         }
 
@@ -246,8 +341,6 @@ namespace QuanLyBanCoffee.GUI
             lbTongSoMon.Text = $"Tổng số món đã chọn: {tongSoLuong}";
 
             tongTienThanhToanCuoiCung = dtMon.AsEnumerable().Sum(row => Convert.ToDecimal(row["ThanhTien"]));
-
-
         }
         private void btnCaPhe_Click(object sender, EventArgs e)
         {
